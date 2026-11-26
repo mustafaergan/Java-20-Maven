@@ -17,7 +17,7 @@ Maven eğitiminde kullanılan küçük Java projeleri: Maven proje yapısı, ya�
 
 - Java 8
 - Maven (`maven-compiler-plugin` 3.5.1)
-- Gson 2.8.1 (`Marka`), JUnit 3.8.1 (`maven`)
+- Gson 2.8.9 (`Marka`), JUnit 3.8.1 (`maven`)
 
 ## Çalıştırma
 
